@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "lowui",
+  "version": "${version}",
+  "name": "LowUI",
+  "description": "Minimalist 60-120FPS custom background & audio title screen mod with FFmpeg drag-and-drop.",
+  "authors": ["Rei"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.glyph2u.lowui.LowUIClient"
+    ]
+  },
+  "mixins": [
+    "lowui.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
